@@ -1,0 +1,88 @@
+.container
+{
+    display: flex;
+    height: 100svh;
+}
+.main
+{
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:clamp(2rem,2vw,4rem);
+    background-color: #fffdfd;
+}
+.aside
+{
+    width: 65%;
+    background: url('../../../assets/img/bg.jpeg') center center;
+    background-repeat: none;
+    background-size: cover;
+    position: relative;
+}
+.shadow
+{
+    position: absolute;
+    top:0;
+    left:0;
+    right:0;
+    bottom:0;
+    background: linear-gradient(270deg,rgba(255, 255, 255, 0),#ffffff 100%);
+    backdrop-filter: blur(2px);
+}
+.logo
+{
+    width: clamp(15rem,15vw,30rem);
+}
+.hr
+{
+    width: 50%;
+    height: clamp(.15rem,.15vw,.3rem);
+    background-color: #4e4e4e;
+    border: 0;
+    border-radius: 10px;
+}
+.btn
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:clamp(.5rem,.5vw,1rem);
+    outline: none;
+    color: white;
+    border:0;
+    font-weight: 700;
+    background-color: #249186;
+    font-size: clamp(1.5rem,1.5vw,3rem);
+    padding: clamp(.6rem,.6vw,1.2rem) clamp(.8rem,.8vw,1.6rem);
+    border-radius: clamp(.6rem,.6vw,1.2rem);
+    cursor: pointer;
+    transition: all .3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.btn:hover
+{
+    background-color: #329b91;
+}
+.microsoftLogo
+{
+    width: 3rem;
+    height: 3rem;
+}
+.p
+{
+    margin-top: .5rem;
+    width: 60%;
+    text-align: center;
+    font-family: "Work Sans", sans-serif;
+    font-weight: 600;
+    font-size: clamp(1rem,1vw,2rem);
+    color: #4e4e4e;
+}
+.loading
+{
+    width: clamp(3rem,3vw,6em);
+    height: clamp(3rem,3vw,6rem);
+}

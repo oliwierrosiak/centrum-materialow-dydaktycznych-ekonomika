@@ -1,0 +1,30 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body
+{
+  min-height: 100svh;
+  /* font-family: "Work Sans", sans-serif; */
+  font-family: "Roboto", sans-serif;
+}
+html
+{
+  font-size: 16px;
+}
+/* 
+  nagłowki: 'Work Sans', sans-serif
+  teksty: "Roboto"
+
+  primary: #298A81
+
+  secondary: #C2884F
+
+  text: #000000
+
+  text2:  #FFFFFF 
+
+  text 3: #FCF6EF
+
+*/
