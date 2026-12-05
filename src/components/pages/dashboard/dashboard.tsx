@@ -1,9 +1,13 @@
-import styles from './dashboard.module.css'
+import Nav from '../../nav/nav'
+import Main from './main/main'
 
 function Dashboard()
 {
     return(
-        <h1>dashboard</h1>
+        <>
+            <Nav />
+            <Main />
+        </>
     )
 }
 
