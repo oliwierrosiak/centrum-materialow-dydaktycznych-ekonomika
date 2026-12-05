@@ -11,7 +11,7 @@
     justify-content: center;
     align-items: center;
     gap:clamp(2rem,2vw,4rem);
-    background-color: #fffdfd;
+    background-color: var(--color-menu);
 }
 .aside
 {
@@ -28,7 +28,7 @@
     left:0;
     right:0;
     bottom:0;
-    background: linear-gradient(270deg,rgba(255, 255, 255, 0),#ffffff 100%);
+    background: linear-gradient(270deg,rgba(255, 255, 255, 0),var(--color-menu) 100%);
     backdrop-filter: blur(2px);
 }
 .logo
@@ -39,7 +39,7 @@
 {
     width: 50%;
     height: clamp(.15rem,.15vw,.3rem);
-    background-color: #4e4e4e;
+    background-color: var(--color-grey);
     border: 0;
     border-radius: 10px;
 }
@@ -53,7 +53,7 @@
     color: white;
     border:0;
     font-weight: 700;
-    background-color: #249186;
+    background-color: var(--color-primary);
     font-size: clamp(1.5rem,1.5vw,3rem);
     padding: clamp(.6rem,.6vw,1.2rem) clamp(.8rem,.8vw,1.6rem);
     border-radius: clamp(.6rem,.6vw,1.2rem);
@@ -64,7 +64,7 @@
 }
 .btn:hover
 {
-    background-color: #329b91;
+    background-color: var(--color-primary-hover);
 }
 .microsoftLogo
 {
@@ -76,10 +76,10 @@
     margin-top: .5rem;
     width: 60%;
     text-align: center;
-    font-family: "Work Sans", sans-serif;
+    font-family: var(--font-1);
     font-weight: 600;
     font-size: clamp(1rem,1vw,2rem);
-    color: #4e4e4e;
+    color: var(--color-grey);
 }
 .loading
 {

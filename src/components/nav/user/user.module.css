@@ -1,7 +1,7 @@
 .user
 {
-    width: clamp(2.5rem,2.5vw,5rem);
-    height: clamp(2.5rem,2.5vw,5rem);
+    width: clamp(2rem,2vw,4rem);
+    height: clamp(2rem,2vw,4rem);
     outline: none;
     border: 0;
     overflow: hidden;
@@ -10,7 +10,7 @@
     align-items: center;
     overflow: hidden;
     border-radius: 50%;
-    border: clamp(.25rem,.25vw,.5rem) solid #298A81;
+    border: clamp(.25rem,.25vw,.5rem) solid var(--color-primary);
     cursor: pointer;
     transition: border .3s ease;
 }
@@ -21,7 +21,7 @@
 }
 .user:hover
 {
-    border: clamp(.25rem,.25vw,.5rem) solid #329b91;
+    border: clamp(.25rem,.25vw,.5rem) solid var(--color-primary-hover);
 }
 .user:hover>img
 {

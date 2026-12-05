@@ -1,6 +1,6 @@
 .main
 {
-    background-color: #EAF1FF;
+    background-color: var(--color-bg);
     width: 100%;
     min-height: 100svh;
 }

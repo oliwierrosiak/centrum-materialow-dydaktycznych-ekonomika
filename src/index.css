@@ -1,3 +1,17 @@
+:root
+{
+  --color-primary:#298A81;
+  --color-primary-hover:#329b91;
+  --color-secondary:#C2884F;
+  --color-menu:#FFFFFF ;
+  --color-bg:#EAF1FF;
+  --color-grey:rgb(126, 126, 126);
+  --color-text-1:#000000;
+  --color-text-2:#FFFFFF;
+
+  --font-1:"Roboto", sans-serif;
+  --font-2:"Work Sans", sans-serif;
+}
 *{
   box-sizing: border-box;
   margin: 0;
@@ -6,8 +20,7 @@
 body
 {
   min-height: 100svh;
-  /* font-family: "Work Sans", sans-serif; */
-  font-family: "Roboto", sans-serif;
+  font-family: var(--font-1)
 }
 html
 {
