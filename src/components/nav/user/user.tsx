@@ -1,12 +1,49 @@
 import styles from './user.module.css'
 import userDefaultIcon from '../../../assets/img/user.png'
+import { useContext, useEffect, useState } from 'react'
+import Logout from '../../../assets/svg/logout'
+import LoginContext from '../../../context/loginContext'
 
 function User()
 {
+    const [displayMenu,setDisplayMenu] = useState(false)
+
+    const {setLogged} = useContext(LoginContext)
+
+    const windowClicked = (e:MouseEvent)=>
+    {
+        const element = e.target as HTMLElement
+        if(!element.closest(`.${styles.user}`))
+        {
+            setDisplayMenu(false)
+        }
+    }
+
+    useEffect(()=>{
+        window.addEventListener('click',windowClicked)
+        return ()=>
+        {
+            window.removeEventListener('click',windowClicked)
+        }
+    },[])
+
     return(
-        <button className={styles.user}>
-            <img src={userDefaultIcon}/>
-        </button>
+        <div className={styles.user}>
+            <button className={styles.btn} onClick={e=>setDisplayMenu(!displayMenu)}>
+                <img src={userDefaultIcon}/>
+            </button>
+            
+            {displayMenu && <div className={styles.menu}>
+                <img src={userDefaultIcon} className={styles.menuUserImg}/>
+                <h2>Oliwier Rosiak</h2>
+                <h3>Uczeń</h3>
+                <hr className={styles.hr}></hr>
+                <button className={styles.logout} onClick={e=>setLogged(false)}>
+                    <Logout class={styles.logoutIcon}/>
+                    Wyloguj się
+                </button>
+            </div>}
+        </div>
     )
 }
 
