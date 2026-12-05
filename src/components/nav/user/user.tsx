@@ -33,7 +33,7 @@ function User()
                 <img src={userDefaultIcon}/>
             </button>
             
-            {displayMenu && <div className={styles.menu}>
+            <div className={`${styles.menu} ${displayMenu?styles.displayMenu:''}`}>
                 <img src={userDefaultIcon} className={styles.menuUserImg}/>
                 <h2>Oliwier Rosiak</h2>
                 <h3>Uczeń</h3>
@@ -42,7 +42,7 @@ function User()
                     <Logout class={styles.logoutIcon}/>
                     Wyloguj się
                 </button>
-            </div>}
+            </div>
         </div>
     )
 }
