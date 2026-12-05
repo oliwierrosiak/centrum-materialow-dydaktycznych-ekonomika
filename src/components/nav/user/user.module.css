@@ -38,7 +38,7 @@
     position: absolute;
     top:clamp(4rem,4vw,8rem);
     right: clamp(-.8rem,-.4vw,-.4rem);
-    width: 14rem;
+    width: 16rem;
     background-color: var(--color-menu);
     display: flex;
     flex-direction: column;
@@ -57,15 +57,15 @@
 }
 .menuUserImg
 {
-    width: clamp(4rem,4vw,8rem);
-    height: clamp(4rem,4vw,8rem);
+    width: clamp(5rem,5vw,10rem);
+    height: clamp(5rem,5vw,10rem);
     border-radius: 50%;
-    border: clamp(.25rem,.25vw,.5rem) solid var(--color-primary);
-    margin-bottom: clamp(.4rem,.4vw,.8rem);
+    border: clamp(.3rem,.3vw,.6rem) solid var(--color-primary);
+    margin-bottom: clamp(.6rem,.6vw,1.2rem);
 }
 .menu>h2
 {
-    font-size: clamp(1rem,1vw,2rem);
+    font-size: clamp(1.1rem,1.1vw,2.2rem);
     text-align: center;
     font-weight: 900;
     color: var(--color-text-1);
@@ -73,22 +73,22 @@
 }
 .menu>h3
 {
-    font-size: clamp(.8rem,.8vw,1.6rem);
+    font-size: clamp(.9rem,.9vw,1.8rem);
     text-align: center;
     color: var(--color-grey);
     font-family: var(--font-3);
 }
 .hr{
-    width: 90%;
+    width: 85%;
     height: clamp(.2rem,.2vw,.4rem);
     background-color: var(--color-grey);
     border-radius: 10px;
-    margin: clamp(.6rem,.6vw,1.2rem);
+    margin: clamp(.75rem,.75vw,1.5rem);
 }
 .logout
 {
-    width: 90%;
-    font-size: clamp(1rem,1vw,2rem);
+    width: 85%;
+    font-size: clamp(1.2rem,1.2vw,2.4rem);
     outline: none;
     border: 0;
     border-radius: clamp(.5rem,.5vw,1rem);
@@ -106,8 +106,8 @@
 }
 .logoutIcon
 {
-    width: clamp(1.4rem,1.4vw,2.8rem);
-    height: clamp(1.4rem,1.4vw,2.8rem);
+    width: clamp(1.5rem,1.5vw,3rem);
+    height: clamp(1.5rem,1.5vw,3rem);
 }
 .logout:hover
 {
