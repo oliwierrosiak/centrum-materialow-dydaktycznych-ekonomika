@@ -61,6 +61,7 @@
     transition: all .3s ease;
     position: relative;
     overflow: hidden;
+    font-family: var(--font-2);
 }
 .btn:hover
 {
@@ -68,15 +69,15 @@
 }
 .microsoftLogo
 {
-    width: 3rem;
-    height: 3rem;
+    width: clamp(2.2rem,2.2vw,4.4rem);
+    height: clamp(2.2rem,2.2vw,4.4rem);
 }
 .p
 {
     margin-top: .5rem;
     width: 60%;
     text-align: center;
-    font-family: var(--font-1);
+    font-family: var(--font-3);
     font-weight: 600;
     font-size: clamp(1rem,1vw,2rem);
     color: var(--color-grey);

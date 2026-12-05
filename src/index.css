@@ -6,11 +6,14 @@
   --color-menu:#FFFFFF ;
   --color-bg:#EAF1FF;
   --color-grey:rgb(126, 126, 126);
+  
   --color-text-1:#000000;
   --color-text-2:#FFFFFF;
 
   --font-1:"Roboto", sans-serif;
-  --font-2:"Work Sans", sans-serif;
+  --font-2:"Google Sans", sans-serif;
+  --font-3:"Work Sans", sans-serif;
+  --font-4:"Lato", sans-serif;
 }
 *{
   box-sizing: border-box;
@@ -29,6 +32,10 @@ html
 /* 
   nagłowki: 'Work Sans', sans-serif
   teksty: "Roboto"
+
+  font-family: "Lato", sans-serif;
+
+  font-family: "Google Sans", sans-serif;
 
   primary: #298A81
 

@@ -38,12 +38,12 @@
     position: absolute;
     top:clamp(4rem,4vw,8rem);
     right: clamp(-.8rem,-.4vw,-.4rem);
-    width: 16rem;
+    width: 14rem;
     background-color: var(--color-menu);
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: clamp(1.5rem,1.5vw,3rem);
+    padding: clamp(1.5rem,1.5vw,3rem) clamp(.5rem,.5vw,1rem);
     border-radius: clamp(.8rem,.8vw,1.6rem);
     transform: scale(0);
     opacity: 0;
@@ -76,7 +76,7 @@
     font-size: clamp(.8rem,.8vw,1.6rem);
     text-align: center;
     color: var(--color-grey);
-    font-family: var(--font-2);
+    font-family: var(--font-3);
 }
 .hr{
     width: 90%;
