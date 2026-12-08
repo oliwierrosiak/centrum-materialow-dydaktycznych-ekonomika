@@ -1,14 +1,14 @@
-import styles from './nav.module.css'
+import styles from './header.module.css'
 import logo from '../../assets/img/logo.png'
 import Search from './search/search'
 import User from './user/user'
 import Heart from '../../assets/svg/heart'
 import SearchIcon from '../../assets/svg/search'
 
-function Nav()
+function Header()
 {
     return(
-        <nav className={styles.nav}>
+        <header className={styles.header}>
             <img src={logo} className={styles.logo} />
 
             <Search />
@@ -22,8 +22,8 @@ function Nav()
                 </button>
                 <User />
             </div>
-        </nav>
+        </header>
     )
 }
 
-export default Nav
+export default Header

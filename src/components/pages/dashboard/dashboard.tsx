@@ -1,11 +1,11 @@
-import Nav from '../../nav/nav'
+import Header from '../../header/header'
 import Main from './main/main'
 
 function Dashboard()
 {
     return(
         <>
-            <Nav />
+            <Header />
             <Main />
         </>
     )
