@@ -4,12 +4,20 @@ import Search from './search/search'
 import User from './user/user'
 import Heart from '../../assets/svg/heart'
 import SearchIcon from '../../assets/svg/search'
+import { useNavigate } from 'react-router'
 
 function Header()
 {
+    const navigate = useNavigate()
+
+    const logoClicked = () =>
+    {
+        navigate('/')
+    }
+
     return(
         <header className={styles.header}>
-            <img src={logo} className={styles.logo} />
+            <img src={logo} className={styles.logo} onClick={logoClicked}/>
 
             <Search />
 

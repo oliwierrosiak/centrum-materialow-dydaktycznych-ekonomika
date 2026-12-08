@@ -10,10 +10,11 @@
     align-items: center;
     z-index: 3;
     height: 4.5rem;
+    cursor: pointer;
 }
 .logo
 {
-    height: clamp(3.5rem,3.5vw,7rem);
+    height: clamp(3.2rem,3.2vw,6.4rem);
 }
 .rightMenu
 {
