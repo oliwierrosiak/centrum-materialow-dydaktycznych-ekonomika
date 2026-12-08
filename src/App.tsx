@@ -3,6 +3,8 @@ import './App.css'
 import Home from './components/pages/home/home'
 import LoginContext from './context/loginContext'
 import Dashboard from './components/pages/dashboard/dashboard'
+import { BrowserRouter as Router,Routes,Route } from 'react-router'
+import Subject from './components/pages/subject/subject'
 
 function App() {
 
@@ -16,7 +18,13 @@ function App() {
 
   return (
     <LoginContext.Provider value={{logged,setLogged}}>
-      {logged?<Dashboard/>:<Home />}
+
+      <Router>
+        <Routes>
+          <Route path='/' element={logged?<Dashboard/>:<Home />}/>
+          <Route path='/subject/:id' element={<Subject />}/>
+        </Routes>
+      </Router>
     </LoginContext.Provider>
   )
 }
