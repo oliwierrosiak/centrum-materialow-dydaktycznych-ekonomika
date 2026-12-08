@@ -1,7 +1,6 @@
 .article
 {
     background-color: #d1d9eb;
-    width: 100%;
     height: clamp(17.2rem,17.2vw,34.4rem);
     display: flex;
     flex-direction: column;
@@ -57,12 +56,13 @@
     text-align: center;
     font-weight: 700;
     font-family: var(--font-2);
-    max-height: clamp(3rem,3vw,6rem);
+    max-height: clamp(4rem,4vw,8rem);
     overflow: hidden;
     text-overflow: ellipsis;
     display: -webkit-box;
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 2;
+    /* background-color: red; */
 }
 @keyframes bouncing{
     0%{
@@ -71,5 +71,76 @@
     100%
     {
          transform: translate(0,clamp(-1.6rem,-.8vw,-.8rem));
+    }
+}
+@media(max-width:1550px)
+{
+    .article
+    {
+        height: clamp(16rem,16vw,32rem); 
+    }
+}
+@media(max-width:1150px)
+{
+    .article
+    {
+        height: clamp(18rem,18vw,36rem);
+    }
+    .imgContainer
+    {
+        width: 60%;
+    }
+}
+@media(max-width:1000px)
+{
+    .article
+    {
+        padding: clamp(1rem,1vw,2rem);
+    }
+    .imgContainer
+    {
+        width: 70%;
+         height: clamp(8rem,8vw,16rem);
+    }
+}
+@media(max-width:900px)
+{
+    .article
+    {
+        height: clamp(15rem,15vw,30rem);
+    }
+}
+@media(max-width:700px)
+{
+    .imgContainer
+    {
+        width: 60%;
+    }
+}
+@media(max-width:570px)
+{
+    .imgContainer
+    {
+        width: 70%;
+    }
+}
+@media(max-width:500px)
+{
+    .imgContainer
+    {
+        height: clamp(6rem,6vw,12rem);
+        width: 80%;
+    }
+}
+@media(max-width:445px)
+{
+    .article
+    {
+        height: 65vw;
+    }
+    .imgContainer
+    {
+        height: 40vw;
+        width: 40vw;
     }
 }
