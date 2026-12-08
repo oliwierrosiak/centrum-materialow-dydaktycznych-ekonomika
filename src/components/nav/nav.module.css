@@ -47,3 +47,33 @@
 {
     fill:var(--color-primary);
 }
+.searchContainer
+{
+     width: clamp(2rem,2vw,4rem);
+    height: clamp(2rem,2vw,4rem);
+    justify-content: center;
+    align-items: center;
+    display: none;
+}
+.search
+{
+    width: 100%;
+    height: 100%;
+    fill: var(--color-primary);
+    transform: scale(1.15);
+}
+.searchContainer:hover>.search
+{
+    fill: var(--color-primary-hover);
+}
+@media(max-width:560px)
+{
+    .searchContainer
+    {
+        display: flex;
+    }
+    .rightMenu
+    {
+        gap:clamp(.7rem,.7vw,1.4rem);
+    }
+}
