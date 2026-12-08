@@ -33,7 +33,7 @@
     height: 100%;
     overflow: auto;
 }
-.ol
+.ul
 {
     display: flex;
     flex-direction: column;
