@@ -6,16 +6,106 @@
     display: flex;
     flex-direction: column;
     gap:clamp(1rem,1vw,2rem);
-    grid-column: 1/2;
     width: 55vw;
 }
 .header
 {
-    font-size: clamp(1.2rem,1.2vw,2.4rem);
-    font-family: var(--font-1);
+    width: 100%;
+}
+.header>h2
+{
+    font-size: clamp(1.6rem,1.6vw,3.2rem);
+    font-family: var(--font-4);
+    font-weight: 900;
 }
 .content
 {
+    width: 100%;
     white-space: pre-wrap;
     font-size: clamp(1rem,1vw,2rem);
+    font-family: var(--font-1);
+    padding: 0 clamp(1rem,1vw,2rem);
+    color: var(--color-text-3);
+}
+.gallery
+{
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap:clamp(1rem,1vw,2rem);
+}
+.gallery>img
+{
+    max-width: 100%;
+    max-height: clamp(30rem,30vw,60rem);
+}
+.manyImg>img
+{
+    max-width: 45%;
+}
+.hr
+{
+    width: 90%;
+    height: clamp(.2rem,.2vw,.4rem);
+    background-color: var(--color-grey);
+    border-radius: 10px;
+    margin: clamp(.7rem,.7vw,1.4rem) 0;
+    margin-left: 5%;
+}
+.files
+{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0 5%;
+    gap:clamp(1.5rem,1.5vw,3rem) clamp(1.5rem,1.5vw,3rem);
+}
+.files>h3
+{
+    font-size: clamp(1.2rem,1.2vw,2.4rem);
+    font-family: var(--font-2);
+    width: 100%;
+    text-align: center;
+}
+.file
+{
+    background-color: rgb(108, 108, 108);
+    text-decoration: none;
+    padding: clamp(.5rem,.5vw,1rem) clamp(.7rem,.7vw,1.4rem);
+    color: var(--color-text-2);
+    border-radius: clamp(.8rem,.8vw,1.6rem);
+    font-size: clamp(.9rem,.9vw,1.8rem);
+    display: flex;
+    gap:clamp(.5rem,.5vw,1rem);
+    align-items: center;
+    font-weight: 700;
+    font-family: var(--font-2);
+    transition: all .3s ease;
+}
+.iconContainer
+{
+    width: clamp(1.8rem,1.8vw,3.4rem);
+    height: clamp(1.8rem,1.8vw,3.4rem);
+    background-color: rgb(146, 146, 146);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all .3s ease;
+}
+.icon
+{
+    width: 62%;
+    height: 62%;
+}
+.file:hover
+{
+    background-color: var(--color-primary);
+}
+.file:hover>.iconContainer
+{
+    background-color: #34ab9f;
 }
