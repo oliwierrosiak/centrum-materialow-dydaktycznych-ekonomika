@@ -48,9 +48,7 @@ function Article(props:LessonType)
                 {props.imgs.map(x=><img src={x} />)}
             </div>
 
-            {props.files.length ? <>
-                <hr className={styles.hr}></hr>
-
+            {props.files.length ?
                 <section className={styles.files}>
                     <h3 className={styles.h3}>Pliki do Lekcji:</h3>
 
@@ -60,8 +58,7 @@ function Article(props:LessonType)
                         </div>
                         {x.name}
                     </a>)}
-                </section>
-            </>:''}
+                </section>:''}
 
         </article>
     )

@@ -77,10 +77,6 @@ function Main()
         window.scrollTo(0,element.offsetTop-header.clientHeight - window.innerWidth/100*2)
     }
 
-    useEffect(()=>{
-        console.log(currentLesson)
-    },[currentLesson])
-
     return(
         <CurrentLessonContext.Provider value={{currentLesson,setCurrentLesson}}>
         <main className={styles.main}>
