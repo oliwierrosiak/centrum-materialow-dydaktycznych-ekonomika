@@ -15,7 +15,7 @@ function Home()
         if(loading)
         {
             setTimeout(() => {
-                // localStorage.setItem('logged','true')
+                localStorage.setItem('logged','true')
                 setLogged(true)
                 setLoading(false)
             }, 3000);

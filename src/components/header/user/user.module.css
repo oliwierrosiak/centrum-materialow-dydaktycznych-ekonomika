@@ -49,6 +49,7 @@
     opacity: 0;
     transition: all .3s ease-out;
     transform-origin: 100% -10%;
+    box-shadow: 0 0 .6rem .3rem rgb(172, 172, 172);
 }
 .displayMenu
 {

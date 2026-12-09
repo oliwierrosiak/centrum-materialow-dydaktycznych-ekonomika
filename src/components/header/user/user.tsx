@@ -19,6 +19,12 @@ function User()
         }
     }
 
+    const logout = () =>
+    {
+        setLogged(false)
+        localStorage.removeItem('logged')
+    }
+
     useEffect(()=>{
         window.addEventListener('click',windowClicked)
         return ()=>
@@ -38,7 +44,7 @@ function User()
                 <h2>Oliwier Rosiak</h2>
                 <h3>Uczeń</h3>
                 <hr className={styles.hr}></hr>
-                <button className={styles.logout} onClick={e=>setLogged(false)}>
+                <button className={styles.logout} onClick={logout}>
                     <Logout class={styles.logoutIcon}/>
                     Wyloguj się
                 </button>
