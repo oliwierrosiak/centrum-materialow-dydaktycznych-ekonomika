@@ -28,6 +28,7 @@ body
 html
 {
   font-size: 16px;
+  scroll-behavior: smooth;
 }
 /* 
   nagłowki: 'Work Sans', sans-serif

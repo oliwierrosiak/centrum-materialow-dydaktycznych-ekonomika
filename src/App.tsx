@@ -5,6 +5,7 @@ import LoginContext from './context/loginContext'
 import Dashboard from './components/pages/dashboard/dashboard'
 import { BrowserRouter as Router,Routes,Route } from 'react-router'
 import Subject from './components/pages/subject/subject'
+import Main from './components/pages/subject/main/main'
 
 function App() {
 
@@ -22,7 +23,7 @@ function App() {
       <Router>
         <Routes>
           <Route path='/' element={logged?<Dashboard/>:<Home />}/>
-          <Route path='/subject/:id' element={<Subject />}/>
+          <Route path='/subject/:subjectId/:categoryId' element={<Subject />} />
         </Routes>
       </Router>
     </LoginContext.Provider>

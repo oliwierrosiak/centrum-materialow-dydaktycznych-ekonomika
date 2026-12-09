@@ -16,7 +16,7 @@ function Header()
     }
 
     return(
-        <header className={styles.header}>
+        <header className={styles.header} id='header'>
             <img src={logo} className={styles.logo} onClick={logoClicked}/>
 
             <Search />

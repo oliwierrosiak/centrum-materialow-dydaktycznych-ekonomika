@@ -10,7 +10,7 @@ function Subject(props:SubjectType)
     const linkClicked = ()=>
     {
         const subjectId = '9843y59774759345'
-        navigation(`/subject/${subjectId}`)
+        navigation(`/subject/${subjectId}/49723784y74y2342`)
     }
 
     return(

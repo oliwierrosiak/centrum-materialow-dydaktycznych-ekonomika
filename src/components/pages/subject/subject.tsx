@@ -10,7 +10,7 @@ function Subject()
         <Header/>
         <div className={styles.container}>
             <Aside/>
-            <Main/>
+            <Main />
         </div>
         </>
     )

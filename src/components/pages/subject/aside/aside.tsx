@@ -244,7 +244,8 @@ const branches: BranchType[] = [
 
 function Aside()
 {
-    const [selectedId,setSelectedId] = useState<number>(40)
+    // const [selectedId,setSelectedId] = useState<number>(0) na bazie danych powinno tu byc 0
+    const [selectedId,setSelectedId] = useState<number>(4)
 
     return(
         <SelectedLinkContext.Provider value={{id:selectedId,setId:setSelectedId}}>
