@@ -1,3 +1,5 @@
+import { useEffect, useState } from 'react';
+import CurrentLessonContext from '../../../../context/currentLesson';
 import type { LessonType } from '../../../../types/lessonType';
 import Article from './article/article';
 import styles from './main.module.css'
@@ -49,6 +51,8 @@ const lessons:LessonType[] = [
 
 function Main()
 {
+    const [currentLesson,setCurrentLesson] = useState('')
+
     const liClicked = (id:number) =>
     {
         const element = document.querySelector(`#id-${id}`) as HTMLElement
@@ -57,15 +61,21 @@ function Main()
         window.scrollTo(0,element.offsetTop-header.clientHeight - window.innerWidth/100*2)
     }
 
+    useEffect(()=>{
+        console.log(currentLesson)
+    },[currentLesson])
+
     return(
+        <CurrentLessonContext.Provider value={{currentLesson,setCurrentLesson}}>
         <main className={styles.main}>
             {lessons.map(x=><Article {...x}/>)}
             <nav className={styles.nav}>
                 <ul>
-                    {lessons.map(x=><li onClick={e=>liClicked(x.id)}>{x.title}</li>)}
+                    {lessons.map(x=><li onClick={e=>liClicked(x.id)} className={currentLesson === `id-${x.id}`?styles.selected:''}>{x.title}</li>)}
                 </ul>
             </nav>
         </main>
+        </CurrentLessonContext.Provider>
     )
 }
 

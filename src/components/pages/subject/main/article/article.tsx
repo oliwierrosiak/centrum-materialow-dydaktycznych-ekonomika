@@ -1,10 +1,42 @@
+import { useContext, useEffect, useRef } from 'react'
 import type { LessonType } from '../../../../../types/lessonType'
 import styles from './article.module.css'
+import CurrentLessonContext from '../../../../../context/currentLesson'
 
 function Article(props:LessonType)
 {
+    const articleRef = useRef<null|HTMLElement>(null)
+
+    const {setCurrentLesson} = useContext(CurrentLessonContext)
+
+    useEffect(() => {
+        const observer = new IntersectionObserver(
+            (entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting && entry.intersectionRatio >= 0.5) {
+                        if(articleRef.current)
+                        {
+                            setCurrentLesson(articleRef.current.id)
+                        }
+                    }
+                })
+            },
+            {
+                threshold: 0.5
+            }
+        )
+
+        if (articleRef.current) {
+            observer.observe(articleRef.current)
+        }
+
+        return () => {
+            observer.disconnect()
+        }
+    }, [])
+
     return(
-        <article className={styles.article} id={`id-${props.id}`}>
+        <article ref={articleRef} className={styles.article} id={`id-${props.id}`}>
             <header className={styles.header}>
                 <h2>{props.title}</h2>
             </header>
